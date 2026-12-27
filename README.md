@@ -1,6 +1,6 @@
-# Weave start page
+# Project Weave start page
 
-The start page for app developers who want to build community apps on the decentralized trust graph.
+The start page for app developers who want to build community apps on the decentralized trust graph. Project Weave brings open protocols to real communities, and brings their feedback back to the protocols.
 
 - **Page:** https://project-weave-tech.github.io/weave-start/
 - **Use cases:** https://project-weave-tech.github.io/weave-start/use-cases/
@@ -12,7 +12,8 @@ Two static pages, no build step:
 | File | What it holds |
 |---|---|
 | `index.html` | The start page. All words are in the object `T`, in English (`en`) and German (`de`) |
-| `use-cases/index.html` | The use case slideshow. The words are in `T`, the phone screens in `S` |
+| `use-cases/index.html` | The use case slideshow |
+| `use-cases/phones.js`, `phones.css` | The use cases themselves: words in `T`, phone screens in `S`. The start page shows three of them |
 | `fonts/` | The Inter typeface, served from here so that visitors' browsers don't contact a font service |
 
 To look at it locally, run `python3 -m http.server` in this folder and open http://localhost:8000.
