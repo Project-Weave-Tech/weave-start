@@ -1,0 +1,31 @@
+# Weave start page
+
+The start page for app developers who want to build community apps on the decentralized trust graph.
+
+- **Page:** https://project-weave-tech.github.io/weave-start/
+- **Use cases:** https://project-weave-tech.github.io/weave-start/use-cases/
+
+## Edit
+
+Two static pages, no build step:
+
+| File | What it holds |
+|---|---|
+| `index.html` | The start page. All words are in the object `T`, in English (`en`) and German (`de`) |
+| `use-cases/index.html` | The use case slideshow. The words are in `T`, the phone screens in `S` |
+| `fonts/` | The Inter typeface, served from here so that visitors' browsers don't contact a font service |
+
+To look at it locally, run `python3 -m http.server` in this folder and open http://localhost:8000.
+
+Every push to `main` is published by GitHub Pages, usually within a minute or two.
+
+## House rules for the words
+
+- Few, plain sentences. No hype.
+- Project Weave doesn't build the protocols. Never write "the Weave stack".
+- Only say that two projects work together if the [interoperability board](https://project-weave-tech.github.io/dtg-interop/) shows it.
+- Change English and German together. Each should read naturally, not like a translation.
+
+## Not ours
+
+The project marks belong to OpenVTC, Trust Stackers and the Real Life Trust Protocol. Inter is under the SIL Open Font License (`fonts/OFL.txt`).
