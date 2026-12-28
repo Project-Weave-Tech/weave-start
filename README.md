@@ -29,4 +29,4 @@ Every push to `main` is published by GitHub Pages, usually within a minute or tw
 
 ## Not ours
 
-The project marks belong to OpenVTC, Trust Stackers and the Real Life Trust Protocol. Inter is under the SIL Open Font License (`fonts/OFL.txt`).
+The project marks belong to OpenVTC, the P2P Trust Stack and the Real Life Trust Protocol. Inter is under the SIL Open Font License (`fonts/OFL.txt`).
