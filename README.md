@@ -30,3 +30,5 @@ Every push to `main` is published by GitHub Pages, usually within a minute or tw
 ## Not ours
 
 The project marks belong to OpenVTC, the P2P Trust Stack and the Real Life Trust Protocol. Inter is under the SIL Open Font License (`fonts/OFL.txt`).
+
+Browsers keep `phones.js` and `phones.css` for ten minutes. After changing either of them, raise the number in `?v=` in both `index.html` files, so that everyone sees the change at once.
