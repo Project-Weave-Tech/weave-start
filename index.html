@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>@font-face{font-family:Inter;font-weight:400 700;font-display:swap;src:url(fonts/inter-latin.woff2) format('woff2')}</style>
-<link rel="stylesheet" href="use-cases/phones.css?v=2">
+<link rel="stylesheet" href="use-cases/phones.css?v=3">
 <style>
 :root{color-scheme:light dark;--gap:120px;--bg:light-dark(#F0F4F1,#111613);--card:light-dark(#fff,#1A221D);--ink:light-dark(#101914,#F1F5F2);--text:light-dark(#4A564E,#B4BFB7);--acc:light-dark(#1B7A43,#5CC987);--on:light-dark(#fff,#0C1A11);--tint:light-dark(#E3F3E9,#1D3727);--line:light-dark(#DCE5DE,#2B3730);--edge:light-dark(#B9CDBF,#3A5244)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -46,14 +46,14 @@ header{padding-block:112px 96px}.g{width:100vw;position:absolute;-webkit-mask-im
 @media(max-width:600px){:root{--gap:88px}.sec h2{font-size:27px;margin-bottom:26px}.jo h2{margin-bottom:10px}.ly>div{grid-template-columns:minmax(0,1fr);gap:12px;padding:18px 20px;min-height:0}.ly li:nth-child(n){display:flex;padding:6px 11px}main{padding-bottom:104px}}
 @media(max-width:940px){.u3{gap:14px}.u3 .ph{zoom:.62}}@media(max-width:700px){.u3 .ph{zoom:.82}.u3{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:calc(50% - 50vw);padding-inline:calc(50vw - 140px);gap:22px}.u3 a{flex:0 0 280px;scroll-snap-align:center}}
 </style></head><body><main id="app"></main>
-<script src="use-cases/phones.js?v=2"></script><script>{
+<script src="use-cases/phones.js?v=3"></script><script>{
 const T={en:{sub:'Project Weave',h:'Decentralized identity, rooted in relationship',i:'Your identity rests on the people and communities who know you. Together, these relationships form your <b>Decentralized Trust Graph</b>. It builds on <a href="https://www.w3.org/TR/did-1.0/">DIDs</a> and <a href="https://www.w3.org/TR/vc-data-model-2.0/">Verifiable Credentials</a> and is the foundation for an open ecosystem of community apps that work together.',board:'Interoperability board',how:'How it works',
 q:[['Trust','The people and groups you share show who you are dealing with, human or AI.'],['Ownership','Your contacts and memberships are yours. Take them to another app, or show them there.'],['Interoperability','Apps speak a common language, even when different teams built them.'],['Independence','If one provider goes away, you carry on with another.'],['Privacy','You share only what is needed, and you know who can see it.']],
 d:[['Identifier','An address that a person, group or AI controls and can prove is theirs.'],['Credential','A signed statement about someone: “Ana is a member of the makerspace.”'],['Trust Task','A message that different apps understand the same way: “Ana asks to join the makerspace.”'],['Ceremony','The whole exchange: Ana asks, the makerspace decides, Ana receives her credential.']],
 tr:['Transport','Carries Trust Tasks, sealed, from one identifier to another. A service in between can’t read what’s inside.'],
 st:'Start building',go:[['OpenVTC','For communities that run their own services: joining, roles, rules.','https://openvtc.net'],['P2P Trust Stack','For Node.js apps and AI agents that talk to each other directly.','https://www.truststackers.com'],['Real Life Trust Protocol','For local-first apps where trust grows directly between people.','https://trust-protocol.real-life.org/','Experimental']],
 s2:['Not everything works together yet. The ','interoperability board',' shows what does.'],
-uc:'What you can build',ua:'All use cases',u3:['Borrow a drill as a member, without a new account.','See the address once two members vouch for you.','Try a new app and bring your contacts and groups along.'],
+uc:'What you can build',ua:'All use cases',u3:['Borrow a drill as a member, without a new account.','See the address once two members vouch for you.','Try a new app without starting from zero.'],
 mi:'<b>Project Weave</b> brings open protocols to real communities, and brings their feedback back to the protocols.',wh:'Why it matters',
 sk:'Where it fits in your stack',ly:[['Your app','What people see and use',[]],['Libraries and services','What your app builds on',['OpenVTC','P2P Trust Stack','Real Life Trust Protocol']],['Shared language','In progress at the DTG working group',['Trust Tasks','Ceremonies','DTG credentials']],['Open standards','From W3C, Trust Over IP and DIF',['DIDs','Verifiable Credentials','TSP','DIDComm']]],
 sw:'<b>Project Weave isn’t one of these layers.</b> We bring together the people who build them and the people who use them.',
@@ -67,7 +67,7 @@ d:[['Identifier','Eine Adresse, die ein Mensch, eine Gruppe oder eine KI selbst 
 tr:['Transport','Bringt Trust Tasks versiegelt von einem Identifier zum anderen. Ein Dienst dazwischen kann den Inhalt nicht lesen.'],
 st:'Loslegen',go:[['OpenVTC','Für Gemeinschaften mit eigenen Diensten: Beitritt, Rollen, Regeln.','https://openvtc.net'],['P2P Trust Stack','Für Node.js-Apps und KI-Agenten, die direkt miteinander sprechen.','https://www.truststackers.com'],['Real Life Trust Protocol','Für Local-first-Apps, in denen Vertrauen direkt zwischen Menschen wächst.','https://trust-protocol.real-life.org/','Experimentell']],
 s2:['Noch funktioniert nicht alles zusammen. Was schon geht, zeigt das ','Interop-Board','.'],
-uc:'Was du bauen kannst',ua:'Alle Use Cases',u3:['Leih dir als Mitglied eine Bohrmaschine, ohne neues Konto.','Sieh die Adresse, sobald zwei Mitglieder für dich bürgen.','Probier eine neue App aus und nimm Kontakte und Gruppen mit.'],
+uc:'Was du bauen kannst',ua:'Alle Use Cases',u3:['Leih dir als Mitglied eine Bohrmaschine, ohne neues Konto.','Sieh die Adresse, sobald zwei Mitglieder für dich bürgen.','Probier eine neue App aus, ohne bei null anzufangen.'],
 mi:'<b>Project Weave</b> bringt offene Protokolle in echte Gemeinschaften und ihre Erfahrungen zurück zu den Protokollen.',wh:'Worauf es ankommt',
 sk:'Wo es im Stack sitzt',ly:[['Deine App','Was Menschen sehen und benutzen',[]],['Bibliotheken und Dienste','Was deine App einbindet',['OpenVTC','P2P Trust Stack','Real Life Trust Protocol']],['Gemeinsame Sprache','In Arbeit in der DTG-Arbeitsgruppe',['Trust Tasks','Zeremonien','DTG-Credentials']],['Offene Standards','Von W3C, Trust Over IP und DIF',['DIDs','Verifiable Credentials','TSP','DIDComm']]],
 sw:'<b>Project Weave ist keine dieser Schichten.</b> Wir bringen die Menschen zusammen, die sie bauen, und die, die sie nutzen.',
