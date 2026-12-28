@@ -13,7 +13,7 @@ Two static pages, no build step:
 |---|---|
 | `index.html` | The start page. All words are in the object `T`, in English (`en`) and German (`de`) |
 | `use-cases/index.html` | The use case slideshow |
-| `use-cases/phones.js`, `phones.css` | The use cases themselves: words in `T`, phone screens in `S`. The start page shows three of them |
+| `use-cases/phones.js`, `phones.css` | The use cases themselves: words in `T`, phone screens in `S`. The start page shows them in a row with arrows, the slideshow one at a time |
 | `fonts/` | The Inter typeface, served from here so that visitors' browsers don't contact a font service |
 
 To look at it locally, run `python3 -m http.server` in this folder and open http://localhost:8000.
