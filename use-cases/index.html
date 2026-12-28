@@ -5,7 +5,7 @@
 <script>try{const t=localStorage.getItem('rls-theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="preload" href="../fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>@font-face{font-family:Inter;font-weight:400 700;font-display:swap;src:url(../fonts/inter-latin.woff2) format('woff2')}</style>
-<link rel="stylesheet" href="phones.css?v=6">
+<link rel="stylesheet" href="phones.css?v=7">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#F0F4F1,#111613);--ink:light-dark(#101914,#F1F5F2);--text:light-dark(#4A564E,#B4BFB7);--acc:light-dark(#1B7A43,#5CC987);--dot:light-dark(#B9CDBF,#3A5244);--card:light-dark(#fff,#1A221D);--line:light-dark(#DCE5DE,#2B3730)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -21,17 +21,17 @@ h2{color:var(--ink);font-size:34px;line-height:1.2;letter-spacing:-.03em;text-wr
 .nav{position:sticky;bottom:0;z-index:3;background:var(--bg);display:flex;align-items:center;justify-content:center;gap:14px;padding:8px 16px 10px}
 .ar{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;color:var(--acc)}.ar:disabled{opacity:.35;cursor:default}.ar svg{width:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .ds{display:flex}.ds button{width:26px;height:44px;border:0;background:none;display:grid;place-items:center;padding:0}.ds button::before{content:"";width:9px;height:9px;border-radius:9px;background:var(--dot);transition:width .2s}.ds [aria-current=true]::before{width:20px;background:var(--acc)}
-.nt{text-align:center;font-size:14px;padding:0 24px 14px;text-wrap:balance}
-@media(max-width:820px){.tk>li{grid-template-columns:minmax(0,1fr);justify-items:center;align-content:start;gap:16px;padding:52px 20px 16px;min-height:0}.ph{zoom:.86}.tx{text-align:center}h2{font-size:26px}.tx p{font-size:17px;margin-top:8px}.nt{font-size:13px}}
+
+@media(max-width:820px){.tk>li{grid-template-columns:minmax(0,1fr);justify-items:center;align-content:start;gap:16px;padding:52px 20px 16px;min-height:0}.ph{zoom:.86}.tx{text-align:center}h2{font-size:26px}.tx p{font-size:17px;margin-top:8px}}
 @media(min-width:821px) and (max-height:780px){.ph{zoom:.88}.tk>li{padding-block:58px 20px}}@media(min-width:821px) and (max-height:660px){.ph{zoom:.76}}
-</style></head><body><main id="app"></main><script src="phones.js?v=6"></script><script>{
+</style></head><body><main id="app"></main><script src="phones.js?v=7"></script><script>{
 const {S,T,P}=USE;
 let l=/de/.test(location.hash)?'de':'en',at=Math.max(0,Math.min(S.length,+(location.hash.match(/\d/)||[1])[0])-1);const $=s=>document.querySelector(s),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const mark=()=>{document.querySelectorAll('.ds button').forEach((b,i)=>b.setAttribute('aria-current',i===at));$('#pv').disabled=at===0;$('#nx').disabled=at===S.length-1;document.querySelectorAll('.tk>li').forEach((s,i)=>s.inert=i!==at)};
 let busy=0;const sync=()=>{const k=$('.tk'),n=Math.round(k.scrollLeft/k.clientWidth);if(!busy&&n!==at){at=n;mark()}};
 const go=(i,q)=>{i=Math.max(0,Math.min(S.length-1,i));const k=$('.tk');at=i;mark();clearTimeout(busy);busy=setTimeout(()=>{busy=0;sync()},q||still?80:1200);k.scrollTo({left:i*k.clientWidth,behavior:q||still?'instant':'smooth'})};
 const draw=()=>{const t=T[l],o=l==='en'?'de':'en';document.documentElement.lang=l;
-$('#app').innerHTML=`<a class="bk" href="../#${l}">← Project Weave</a><button class="la" id="la" lang="${o}" aria-label="${o==='de'?'Deutsch':'English'}">${o.toUpperCase()}</button><ol class="tk">${t.u.map((u,i)=>`<li>${S[i](u)}<div class="tx"><h2>${u.h}</h2><p>${u.p}</p></div></li>`).join('')}</ol><div class="nav"><button class="ar" id="pv" aria-label="${t.pv}">${P('m15 5-7 7 7 7')}</button><div class="ds">${t.u.map((u,i)=>`<button aria-label="${i+1}: ${u.h}"></button>`).join('')}</div><button class="ar" id="nx" aria-label="${t.nx}">${P('m9 5 7 7-7 7')}</button></div><p class="nt">${t.n}</p>`;
+$('#app').innerHTML=`<a class="bk" href="../#${l}">← Project Weave</a><button class="la" id="la" lang="${o}" aria-label="${o==='de'?'Deutsch':'English'}">${o.toUpperCase()}</button><ol class="tk">${t.u.map((u,i)=>`<li>${S[i](u)}<div class="tx"><h2>${u.h}</h2><p>${u.p}</p></div></li>`).join('')}</ol><div class="nav"><button class="ar" id="pv" aria-label="${t.pv}">${P('m15 5-7 7 7 7')}</button><div class="ds">${t.u.map((u,i)=>`<button aria-label="${i+1}: ${u.h}"></button>`).join('')}</div><button class="ar" id="nx" aria-label="${t.nx}">${P('m9 5 7 7-7 7')}</button></div>`;
 $('#la').onclick=()=>{l=o;history.replaceState(null,'','#'+l);draw()};$('#pv').onclick=()=>go(at-1);$('#nx').onclick=()=>go(at+1);document.querySelectorAll('.ds button').forEach((b,i)=>b.onclick=()=>go(i));
 $('.tk').onscroll=sync;$('.tk').onscrollend=()=>{clearTimeout(busy);busy=0;sync()};go(at,1)};
 addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(at+1);else if(e.key==='ArrowLeft')go(at-1);else return;e.preventDefault()});addEventListener('resize',()=>go(at,1));draw()}</script></body></html>
