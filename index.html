@@ -186,4 +186,4 @@ const move=t=>{for(const p of P){p.u=p.x+Math.sin(t*p.s+p.a)*3;p.w=p.y+Math.cos(
 draw();document.fonts?.ready.then(graph);
 const ro=new ResizeObserver(()=>{const o=document.getElementById('g').getBoundingClientRect();if(o.width+'x'+o.height!==size)graph()});ro.observe(app);
 if(!still){let n=0;const loop=t=>{if(++n%2&&scrollY<700)move(t/1000);requestAnimationFrame(loop)};requestAnimationFrame(loop)}
-}</script></body></html>
+}</script><script src="weave-contact.js" data-max="1048px"></script></body></html>
