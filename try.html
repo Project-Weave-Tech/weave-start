@@ -72,9 +72,9 @@ header{padding-block:112px 96px}.g{width:100vw;position:absolute;-webkit-mask-im
 .cb{font:inherit;font-weight:500;min-height:44px;padding:0 20px;border-radius:11px;border:0;background:var(--acc);color:var(--on);cursor:pointer;white-space:nowrap}.cb:focus-visible{outline:2px solid var(--acc);outline-offset:3px}.or{text-align:center;margin:44px 0 18px;font-size:16px;font-weight:500;color:var(--text)}
 @media(max-width:820px){.ai{padding:20px;column-gap:16px;row-gap:14px;align-items:start}.cb{grid-column:2;justify-self:start}.or{margin:36px 0 16px}}
 .ai .q{font:14.5px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--ink);overflow-wrap:anywhere}.ai .q b{font-weight:600;color:var(--acc)}
-.v2{grid-template-columns:minmax(0,1fr);gap:14px}.v2 h3{margin:0}.fd{background:var(--card);border-radius:13px;padding:10px 10px 10px 18px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center}
-.o1{margin-top:0}.v3{grid-template-columns:minmax(0,1fr) auto;padding:14px 14px 14px 24px}.v4 .q{font:inherit;color:var(--text)}
-@media(max-width:820px){.fd{grid-template-columns:minmax(0,1fr);padding:16px;gap:14px}.v3{grid-template-columns:minmax(0,1fr);padding:20px}.fd .cb,.v3 .cb{grid-column:1}}
+.o1{margin-top:0}.fd{background:var(--card);border-radius:13px;padding:10px 10px 10px 18px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:center}
+.w1{padding:14px 14px 14px 24px}.w1{grid-template-columns:44px minmax(0,1fr)}.w2{padding:12px;grid-template-columns:minmax(0,1fr)}.w2 .fd{grid-template-columns:44px minmax(0,1fr) auto;padding:14px 14px 14px 12px}
+@media(max-width:820px){.w1{padding:14px;column-gap:12px;grid-template-columns:32px minmax(0,1fr)}.w1 .m{width:32px;height:32px;margin-top:12px}.w1 .fd{grid-template-columns:minmax(0,1fr);padding:14px;gap:12px}.w1 .cb{grid-column:1}.w2{padding:10px}.w2 .fd{grid-template-columns:32px minmax(0,1fr);gap:12px;padding:16px 14px;align-items:start}.w2 .m{width:32px;height:32px}}
 .vs{position:fixed;z-index:9;left:50%;bottom:14px;transform:translateX(-50%);display:flex;gap:4px;padding:5px;border-radius:14px;background:var(--ink)}.vs button{font:inherit;font-weight:600;width:44px;height:44px;border:0;border-radius:10px;background:none;color:var(--bg);cursor:pointer}.vs [aria-pressed=true]{background:var(--bg);color:var(--ink)}
 </style></head><body><main id="app"></main>
 <script src="use-cases/phones.js?v=8"></script><script>{
@@ -107,10 +107,10 @@ x:[['Der Fachbegriff ist DID, ein dezentraler Identifier. Anas App erzeugt ihn z
 l:[['W3C-Standard','did:webvh','did:key'],['DTG-Credentials (Entwurf)','W3C-Standard'],['Dieser Trust Task (Entwurf)','Alle Trust Tasks','Erste Schritte'],['Diese Zeremonie (Entwurf)','Alle Zeremonien'],['TSP','DIDComm']],
 c:{a:'Ana',m:'Makerspace',s:'Gekürztes Beispiel',y:'ja',w:'Unterwegs',k:['Trust Task, von Ana signiert','versiegelt für den Makerspace','TSP- oder DIDComm-Nachricht','direkt oder über einen Dienst','Der Makerspace öffnet ihn']}}};
 
-let V=+(new URLSearchParams(location.search).get('v')||1);if(!(V>0&&V<5))V=1;
+let V=+(new URLSearchParams(location.search).get('v')||1);if(!(V>0&&V<3))V=1;
 const ai=a=>{const q=`<p class="q">${a.q.replace(/https:\S+?txt/,'<b>$&</b>')}…</p>`,b=`<button class="cb" type="button" aria-live="polite">${a.c}</button>`,h=`<h3>${a.h}</h3>`,x=`<svg class="m" viewBox="0 0 44 44" aria-hidden="true"><path d="M20 5c1.700 10 5 13.300 15 15-10 1.700-13.300 5-15 15-1.700-10-5-13.300-15-15 10-1.700 13.300-5 15-15zM35 28c.7 4 2 5.300 6 6-4 .7-5.300 2-6 6-.7-4-2-5.300-6-6 4-.7 5.300-2 6-6z"/></svg>`;
-return V===1?`<div class="ai">${x}<div>${h}${q}</div>${b}</div>`:V===2?`<div class="ai v2">${h}<div class="fd">${q}${b}</div></div>`:V===3?`<h3 class="or o1">${a.h}</h3><div class="ai v3">${q}${b}</div>`:`<div class="ai v4">${x}<div>${h}${q}</div>${b}</div>`};
-const sw=()=>{const d=document.createElement('div');d.className='vs';d.innerHTML=[1,2,3,4].map(i=>`<button aria-pressed="${i===V}" aria-label="Variante ${i}">${i}</button>`).join('');app.append(d);[...d.children].forEach((b,i)=>b.onclick=()=>{V=i+1;history.replaceState(null,'','?v='+V+'#'+lang);draw();document.getElementById('start').scrollIntoView()})};
+return `<h3 class="or o1">${a.h}</h3>`+(V===1?`<div class="ai w1">${x}<div class="fd">${q}${b}</div></div>`:`<div class="ai w2"><div class="fd">${x}${q}${b}</div></div>`)};
+const sw=()=>{const d=document.createElement('div');d.className='vs';d.innerHTML=[1,2].map(i=>`<button aria-pressed="${i===V}" aria-label="Variante ${i}">${i}</button>`).join('');app.append(d);[...d.children].forEach((b,i)=>b.onclick=()=>{V=i+1;history.replaceState(null,'','?v='+V+'#'+lang);draw();document.getElementById('start').scrollIntoView()})};
 /* Copies the prompt; where the clipboard is blocked, through a hidden text field. */
 const cp=()=>{const q=document.getElementById('start'),L=q.querySelector('.c'),b=q.querySelector('.cb'),a=T[lang].ai,w=()=>q.style.setProperty('--lw',L.getBoundingClientRect().width+'px');w();new ResizeObserver(w).observe(L);
 b.onclick=async()=>{try{await navigator.clipboard.writeText(a.q)}catch(e){const f=document.createElement('textarea');f.value=a.q;document.body.append(f);f.select();document.execCommand('copy');f.remove();b.focus()}b.textContent=a.d;setTimeout(()=>b.textContent=a.c,1800)}};
