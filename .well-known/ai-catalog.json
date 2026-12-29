@@ -1,0 +1,20 @@
+{
+  "specVersion": "1.0",
+  "entries": [
+    {
+      "identifier": "urn:air:projectweave.tech:skill:trust-graph-builder",
+      "type": "application/agent-skills+md",
+      "url": "https://start.projectweave.tech/skills/trust-graph-builder/SKILL.md"
+    },
+    {
+      "identifier": "urn:air:projectweave.tech:skill:trust-flow-designer",
+      "type": "application/agent-skills+md",
+      "url": "https://start.projectweave.tech/skills/trust-flow-designer/SKILL.md"
+    },
+    {
+      "identifier": "urn:air:projectweave.tech:skill:trust-sidecar",
+      "type": "application/agent-skills+md",
+      "url": "https://start.projectweave.tech/skills/trust-sidecar/SKILL.md"
+    }
+  ]
+}

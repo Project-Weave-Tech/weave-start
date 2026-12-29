@@ -2,8 +2,8 @@
 
 The start page for app developers who want to build community apps on the decentralized trust graph. Project Weave brings open protocols to real communities, and brings their feedback back to the protocols.
 
-- **Page:** https://project-weave-tech.github.io/weave-start/
-- **Use cases:** https://project-weave-tech.github.io/weave-start/use-cases/
+- **Page:** https://start.projectweave.tech/
+- **Use cases:** https://start.projectweave.tech/use-cases/
 
 ## Edit
 
@@ -19,6 +19,16 @@ Two static pages, no build step:
 To look at it locally, run `python3 -m http.server` in this folder and open http://localhost:8000.
 
 Every push to `main` is published by GitHub Pages, usually within a minute or two.
+
+## Files for AI assistants
+
+`llms.txt` tells an AI assistant how to help someone build on the trust graph, and lists what it can read. It leads to `resources.json`, `prompts/`, `skills/` and `content/`.
+
+Don't edit these files here. They are written in the repository `weave-developer-page`, and this command brings over the current state:
+
+`node scripts/ai-files.mjs <path to a checkout of weave-developer-page>`
+
+The command also writes `developers.md`, the English text of `index.html`. Run it again after changing the words on the page.
 
 ## House rules for the words
 
