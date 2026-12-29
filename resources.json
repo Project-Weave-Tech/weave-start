@@ -167,7 +167,8 @@
       },
       "relates_to": {
         "board-data": "current capabilities are in its row"
-      }
+      },
+      "status": "Pre-alpha"
     },
     {
       "id": "trust-tasks-getting-started",

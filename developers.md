@@ -75,7 +75,7 @@ Two apps can only reach each other if both speak the same protocol, in versions 
 
 - [OpenVTC](https://openvtc.net): For communities that run their own services: joining, roles, rules.
 - [P2P Trust Stack](https://www.truststackers.com): For Node.js apps and AI agents that talk to each other directly.
-- [Real Life Trust Protocol](https://trust-protocol.real-life.org/) (experimental): For local-first apps where trust grows directly between people.
+- [Real Life Trust Protocol](https://trust-protocol.real-life.org/) (pre-alpha): For local-first apps where trust grows directly between people.
 
 Not everything works together yet. The [interoperability board](https://project-weave-tech.github.io/dtg-interop/) shows what does.
 

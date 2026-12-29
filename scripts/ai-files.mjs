@@ -28,6 +28,17 @@ for (const f of ['llms.txt', 'resources.json']) {
   writeFileSync(`${here}/${f}`, t.replace(theirs, ours));
 }
 
+// Anton, 29 December 2026: the Real Life Trust Protocol is pre-alpha. Say so until Kevin's list does.
+const cat = JSON.parse(readFileSync(`${here}/resources.json`, 'utf8')), rltp = cat.resources.find((r) => r.id === 'rltp');
+if (!rltp) throw new Error('resources.json: no entry "rltp".');
+if (!rltp.status) {
+  rltp.status = 'Pre-alpha';
+  writeFileSync(`${here}/resources.json`, JSON.stringify(cat, null, 2) + '\n');
+  const l = readFileSync(`${here}/llms.txt`, 'utf8'), use = `Use when: ${rltp.use_when}`;
+  if (l.split(use).length !== 2) throw new Error('llms.txt: the entry of the Real Life Trust Protocol was not found once.');
+  writeFileSync(`${here}/llms.txt`, l.replace(use, `${use} Status: Pre-alpha.`));
+}
+
 const html = readFileSync(`${here}/index.html`, 'utf8');
 const t = new Function(`${html.match(/const T=\{[\s\S]*?\n\n/)[0]};return T`)().en;
 const md = (s) => s.replace(/<a href="([^"]+)">(.*?)<\/a>/g, '[$2]($1)').replace(/<\/?b>/g, '**');
