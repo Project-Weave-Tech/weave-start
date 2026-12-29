@@ -1,5 +1,5 @@
 {
-  "about": "Every resource the Weave developer page offers to AI assistants, what each is for and how they fit together. The same list as text: llms.txt.",
+  "about": "Every resource Weave Start offers to AI assistants, what each is for and how they fit together. The same list as text: llms.txt.",
   "site": "https://start.projectweave.tech",
   "updated": "2026-12-27",
   "summary": "Identity anchored to a trust graph: people, communities and AI agents hold their own identifiers (W3C DIDs) and signed statements about each other (W3C Verifiable Credentials 2.0). Communities set their own joining rules; Trust Tasks carry agreed actions; messages are sealed over TSP or DIDComm v2. Not a blockchain, not a central registry, not one implementation. Project Weave does not build these protocols: it maps them, connects the people who do, and helps communities adopt them.",
@@ -33,7 +33,7 @@
     {
       "request": "Explain the protocols or the technology",
       "steps": [
-        "Read Unlearn, then the developer page as plain text.",
+        "Read Unlearn, then Weave Start as plain text.",
         "For detail, search the specification that covers the question, and link to the part you used.",
         "Say which things are drafts, and use the interoperability board for what runs today."
       ]
@@ -122,7 +122,7 @@
       "kind": "starter",
       "url": "https://github.com/bmiller59/openvti-starter",
       "what": "The quickest way to a working example. A TypeScript kit that runs a trust agent and a trust community on your own computer, with small apps to copy: a web page, a community dashboard, a shared room, a signed inbox.",
-      "status": "Playground for demos and testing only. Not safe for real keys or real people.",
+      "status": "Playground for demos and testing only. Not safe for real keys or real people",
       "checked": "2026-12-25",
       "use_when": "The OpenVTC route fits, and your person wants to build a first app. The full stack needs Node 20 or newer, and Docker.",
       "machine_readable": {
@@ -159,6 +159,7 @@
       "kind": "starter",
       "url": "https://trust-protocol.real-life.org/get-started/try-it/",
       "what": "A different design, where trust starts with two people meeting and each group lives on its members' own devices. Has a TypeScript library, test vectors and simulators that run in the browser.",
+      "status": "Pre-alpha",
       "checked": "2026-12-25",
       "use_when": "The app is for people who meet in person, or should work without a server.",
       "machine_readable": {
@@ -167,8 +168,7 @@
       },
       "relates_to": {
         "board-data": "current capabilities are in its row"
-      },
-      "status": "Pre-alpha"
+      }
     },
     {
       "id": "trust-tasks-getting-started",
@@ -203,7 +203,7 @@
     },
     {
       "id": "developer-page",
-      "title": "Developer page as plain text",
+      "title": "Weave Start as plain text",
       "kind": "page",
       "url": "https://start.projectweave.tech/developers.md",
       "what": "The Weave start page in one markdown file: what you can build, what it is about, the stack, the building blocks and where to start.",

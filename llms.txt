@@ -1,4 +1,4 @@
-# Weave developer page
+# Weave Start
 
 > Identity anchored to a trust graph: people, communities and AI agents hold their own identifiers (W3C DIDs) and signed statements about each other (W3C Verifiable Credentials 2.0). Communities set their own joining rules; Trust Tasks carry agreed actions; messages are sealed over TSP or DIDComm v2. Not a blockchain, not a central registry, not one implementation. Project Weave does not build these protocols: it maps them, connects the people who do, and helps communities adopt them.
 
@@ -24,7 +24,7 @@
 
 ## If you are asked: "Explain the protocols or the technology"
 
-1. Read Unlearn, then the developer page as plain text.
+1. Read Unlearn, then Weave Start as plain text.
 2. For detail, search the specification that covers the question, and link to the part you used.
 3. Say which things are drafts, and use the interoperability board for what runs today.
 
@@ -53,7 +53,7 @@
 ## Build a first app
 
 - [When to use OpenVTC, when to use Trust Stackers](https://start.projectweave.tech/content/sections/choose.md): A side-by-side comparison: what each needs you to run, languages, identifiers, Trust Tasks and licence. Use when: Before you recommend or install either one. Related: OpenVTC (compared); Trust Stackers (P2P Trust Stack) (compared); Real Life Trust Protocol (a third option); Interoperability board data (lists the others, and which have been tested together).
-- [OpenVTI starter](https://github.com/bmiller59/openvti-starter): The quickest way to a working example. A TypeScript kit that runs a trust agent and a trust community on your own computer, with small apps to copy: a web page, a community dashboard, a shared room, a signed inbox. Use when: The OpenVTC route fits, and your person wants to build a first app. The full stack needs Node 20 or newer, and Docker. Status: Playground for demos and testing only. Not safe for real keys or real people.. Related: Verifiable Trust Infrastructure (VTI) (runs this); OpenVTC (uses its services); Trust Task registry (every call is one of these).
+- [OpenVTI starter](https://github.com/bmiller59/openvti-starter): The quickest way to a working example. A TypeScript kit that runs a trust agent and a trust community on your own computer, with small apps to copy: a web page, a community dashboard, a shared room, a signed inbox. Use when: The OpenVTC route fits, and your person wants to build a first app. The full stack needs Node 20 or newer, and Docker. Status: Playground for demos and testing only. Not safe for real keys or real people. Related: Verifiable Trust Infrastructure (VTI) (runs this); OpenVTC (uses its services); Trust Task registry (every call is one of these).
   - readme: https://raw.githubusercontent.com/bmiller59/openvti-starter/main/README.md
   - exercises: https://raw.githubusercontent.com/bmiller59/openvti-starter/main/docs/TRY-THIS.md
   - architecture: https://raw.githubusercontent.com/bmiller59/openvti-starter/main/docs/ARCHITECTURE.md
@@ -70,7 +70,7 @@
 
 ## Overview
 
-- [Developer page as plain text](https://start.projectweave.tech/developers.md): The Weave start page in one markdown file: what you can build, what it is about, the stack, the building blocks and where to start. Use when: You need the overview that people see.
+- [Weave Start as plain text](https://start.projectweave.tech/developers.md): The Weave start page in one markdown file: what you can build, what it is about, the stack, the building blocks and where to start. Use when: You need the overview that people see.
 - [VTI in Five Pages](https://claude.ai/artifact/TRtDXNHqqEfvQ7N4f9PRuQ): The whole stack in five pages, from Glenn Gore of Affinidi. Made for people to read. Some AI tools can't open it; use the VTI specification instead. Use when: Your person wants a short overview to read themselves. Related: Verifiable Trust Infrastructure (VTI) (a short version of this).
 - [The First Person Project white paper](https://www.firstperson.network/white-paper): The wider project: proving that people online are real and unique through verifiable trust relationships. Use when: Your person asks why this exists or where it is heading. Status: Version 2.0.
 

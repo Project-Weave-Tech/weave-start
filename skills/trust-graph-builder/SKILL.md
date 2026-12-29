@@ -16,7 +16,7 @@ The links below are listed, with what each is for, in [resources.json](https://s
 
 ## Explain something
 
-1. Read the [developer page as plain text](https://start.projectweave.tech/developers.md) for the overview.
+1. Read the [Weave Start page as plain text](https://start.projectweave.tech/developers.md) for the overview.
 2. For detail, search the specification that covers the question. They are long, so don't read them whole. Link to the part you used.
 3. Start from what the person knows. Say how this differs from the platform version of the same thing.
 4. Say what is a draft, and what the interoperability board shows running today.
