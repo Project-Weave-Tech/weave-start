@@ -2,7 +2,7 @@
 
 > The Project Weave start page for app developers (https://start.projectweave.tech) as plain text.
 
-Your identity rests on the people and communities who know you. Together, these relationships form your **Decentralized Trust Graph**. It builds on [DIDs](https://www.w3.org/TR/did-1.0/) and [Verifiable Credentials](https://www.w3.org/TR/vc-data-model-2.0/) and is the foundation for an open ecosystem of community apps that work together.
+Your identity rests on the people and communities who know you. Together, these relationships form your **Decentralized Trust Graph**. It builds on [DIDs](#identifier) and [Verifiable Credentials](#credential) and is the foundation for an open ecosystem of community apps that work together.
 
 ## What you can build
 
