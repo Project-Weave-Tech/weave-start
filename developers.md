@@ -23,7 +23,7 @@ Your identity rests on the people and communities who know you. Together, these 
 ## The stack
 
 1. **Your app**
-2. **Libraries and services**: OpenVTC, P2P Trust Stack, Real Life Trust Protocol
+2. **Stacks and libraries**: OpenVTC, P2P Trust Stack, Real Life Trust Protocol
 3. **Shared language**: Trust Tasks, Ceremonies, DTG credentials
 4. **Open standards**: DIDs, Verifiable Credentials, TSP, DIDComm
 
