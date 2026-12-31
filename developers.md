@@ -6,6 +6,8 @@ Your identity rests on the people and communities who know you. Together, these 
 
 ## What you can build
 
+**This page shows the goal, not the current state.** You can build and try out prototypes, but don’t expect production apps: the protocols and their implementations are in active development. Things move fast, and not everything here works yet. [Tell us](mailto:hello@projectweave.tech) what works, what doesn’t and what’s missing. We take your feedback to the standards groups and the teams who build the software.
+
 - Borrow a drill as a member, without a new account.
 - See the address once two members vouch for you.
 - See which friends and groups you share.

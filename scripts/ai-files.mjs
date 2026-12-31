@@ -52,6 +52,8 @@ ${md(t.i)}
 
 ## ${t.uc}
 
+${md(t.ye).replace('#join', 'mailto:hello@projectweave.tech')}
+
 ${t.u3.map((x) => `- ${x}`).join('\n')}
 
 ## ${t.wh}
