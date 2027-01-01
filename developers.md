@@ -6,7 +6,7 @@ Your identity rests on the people and communities who know you. Together, these 
 
 ## What you can build
 
-These examples show where we’re heading. You can build prototypes today. The protocols are still in development. [Tell us](mailto:hello@projectweave.tech) what works, what doesn’t and what’s missing. We bring your feedback to the protocols.
+These examples show where we’re heading. The protocols are still in development, but you can start prototyping now. [Tell us](mailto:hello@projectweave.tech) what works, what doesn’t and what’s missing. We bring your feedback to the protocols.
 
 - Borrow a drill as a member, without a new account.
 - See the address once two members vouch for you.
