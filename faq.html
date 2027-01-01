@@ -42,27 +42,28 @@ article p,article li{text-wrap:pretty}article p+p,article ul,article ul+p{margin
 <p class="in" lang="en">Questions people have asked us about Project Weave.</p>
 <p class="in" lang="de">Fragen, die uns zu Project Weave gestellt wurden.</p>
 
-<!-- One article per question. The id is its address and stays as it is once the link has been shared. -->
+<!-- One article per question. The id is its address and stays as it is once the link has been shared.
+data-short is the answer in one or two sentences, for the preview in a chat. After every change run: node scripts/faq-links.mjs -->
 <article id="nostr">
-<div lang="en"><h2>What’s the difference from Nostr?</h2>
+<div lang="en" data-short="Nostr is mainly made for public posts. Project Weave is about relationships: who knows each other, who belongs and who vouches for whom."><h2>What’s the difference from Nostr?</h2>
 <p>Nostr is mainly made for publishing in the open without depending on a platform. You sign posts with your key, and servers called relays pass them on. Who you follow is usually public.</p>
 <p>Project Weave is about relationships: who knows each other, who belongs to a community and who vouches for whom. These statements are signed and belong to the people involved. You decide who sees them, and you can use a different identifier for each relationship.</p>
 <p>They have a lot in common: your identity belongs to you, not to a platform. Apps from different teams speak a common language, so they work together. And when you switch apps, you take your contacts with you.</p></div>
-<div lang="de"><h2>Was ist der Unterschied zu Nostr?</h2>
+<div lang="de" data-short="Nostr ist vor allem für öffentliche Beiträge gemacht. Bei Project Weave geht es um Beziehungen: wer sich kennt, wer dazugehört und wer für wen bürgt."><h2>Was ist der Unterschied zu Nostr?</h2>
 <p>Nostr ist vor allem dafür gemacht, öffentlich zu veröffentlichen, ohne von einer Plattform abzuhängen. Du unterschreibst Beiträge mit deinem Schlüssel, und Server, die Relays, verteilen sie. Wem du folgst, ist normalerweise öffentlich.</p>
 <p>Bei Project Weave geht es um Beziehungen: wer sich kennt, wer zu einer Gemeinschaft gehört und wer für wen bürgt. Solche Aussagen werden unterschrieben und gehören den Beteiligten. Du entscheidest, wem du sie zeigst, und kannst in jeder Beziehung eine andere Kennung verwenden.</p>
 <p>Vieles ist beiden gemeinsam: Deine Identität gehört dir und keiner Plattform. Apps verschiedener Teams sprechen eine gemeinsame Sprache und arbeiten deshalb zusammen. Und wenn du die App wechselst, nimmst du deine Kontakte mit.</p></div>
 </article>
 
 <article id="nostr-together">
-<div lang="en"><h2>How can Nostr and Project Weave work together?</h2>
+<div lang="en" data-short="They complement each other: Nostr for what everyone may see, Project Weave for relationships and memberships that you control."><h2>How can Nostr and Project Weave work together?</h2>
 <p>They complement each other: Nostr for what everyone may see, Project Weave for relationships and memberships that you control.</p>
 <p>We see three ways:</p>
 <ul><li><b>Identity:</b> A Nostr key can also be written as a DID, <a href="https://nostrcg.github.io/did-nostr/">did:nostr</a>. So a community could issue a membership to your Nostr identity. But if you use the same key everywhere, you can be recognized everywhere. For private relationships, a separate identifier is better.</li>
 <li><b>Trust:</b> A Nostr app could show you that the person behind an account is known to your friends, if that person wants this.</li>
 <li><b>Transport:</b> Nostr relays can also carry encrypted messages between Project Weave apps.</li></ul>
 <p>This isn’t ready yet. If you’d like to build it, <a href="mailto:hello@projectweave.tech">write to us</a>.</p></div>
-<div lang="de"><h2>Wie können Nostr und Project Weave zusammenwirken?</h2>
+<div lang="de" data-short="Sie ergänzen sich: Nostr für das, was alle sehen dürfen, Project Weave für Beziehungen und Mitgliedschaften, über die du selbst bestimmst."><h2>Wie können Nostr und Project Weave zusammenwirken?</h2>
 <p>Sie ergänzen sich: Nostr für das, was alle sehen dürfen, Project Weave für Beziehungen und Mitgliedschaften, über die du selbst bestimmst.</p>
 <p>Drei Wege sind denkbar:</p>
 <ul><li><b>Identität:</b> Ein Nostr-Schlüssel lässt sich auch als DID schreiben, als <a href="https://nostrcg.github.io/did-nostr/">did:nostr</a>. Eine Gemeinschaft könnte ihre Mitgliedschaft also für deine Nostr-Identität ausstellen. Wer überall denselben Schlüssel nutzt, ist aber auch überall wiederzuerkennen. Für private Beziehungen ist eine eigene Kennung besser.</li>
@@ -80,9 +81,9 @@ T={en:['Share this answer','Link copied','Questions and answers: Project Weave',
 at=()=>location.hash.replace(/^#(?:(?:de|en)(?:\/|$))?/,''),
 label=()=>{const t=T[e.lang];document.title=t[2];th.setAttribute('aria-label',t[3]);$('.cp').forEach(b=>{b.title=t[0];b.setAttribute('aria-label',t[0])});$('nav a')[0].href='./#'+e.lang},
 go=()=>{const m=location.hash.match(/^#(de|en)(\/|$)/);if(m)e.lang=m[1];label();const a=at()&&document.getElementById(at());$('article').forEach(x=>x.classList.toggle('on',x===a));if(a)a.scrollIntoView()};
-// Share: phones and tablets open their own share menu, elsewhere the link is copied
+// Each answer has an address of its own, so a chat can show its preview; it leads back here. Share: phones and tablets open their own share menu, elsewhere the link is copied
 $('article').forEach(a=>{const b=document.createElement('button');b.className='cp';b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.600 13.500 6.800 4M15.400 6.500l-6.800 4"/></svg><span role="status"></span>';const n=b.lastChild;let w;
-b.onclick=async()=>{const url=location.href.split('#')[0]+'#'+e.lang+'/'+a.id,title=a.querySelector(`:scope>[lang=${e.lang}] h2`).textContent;
+b.onclick=async()=>{const url=new URL('q/'+e.lang+'/'+a.id,location.href).href,title=a.querySelector(`:scope>[lang=${e.lang}] h2`).textContent;
 if(navigator.share&&matchMedia('(pointer:coarse)').matches){try{await navigator.share({title,url})}catch(x){}return}
 try{await navigator.clipboard.writeText(url);n.textContent=T[e.lang][1]}catch(x){n.textContent=url}
 clearTimeout(w);w=setTimeout(()=>n.textContent='',n.textContent===url?9000:1800)};a.append(b)});
