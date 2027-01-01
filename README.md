@@ -30,13 +30,13 @@ Don't edit these files here. They are written in the repository `weave-developer
 
 The command also writes `developers.md`, the English text of `index.html`. Run it again after changing the words on the page.
 
-## Questions and answers
+## Addresses per language
 
-`faq.html` holds every question in English and German. Each one has a page of its own under `q/`, so a shared link shows the question and a short answer in a chat. This command writes those pages and their pictures. Run it after every change to a question:
+Every page has an address of its own in English and German: `/en/` and `/de/`, `/de/architectures`, `/de/use-cases`, `/de/faq/`. So does every question in `faq.html`: `/de/faq/nostr`. A chat reads the preview there, a person is led on to the page. The folders `en/` and `de/` are written by this command. Run it after changing a title, an intro or a question:
 
-`node scripts/faq-links.mjs`
+`node scripts/links.mjs`
 
-It needs Playwright with Chromium.
+It needs Playwright with Chromium. The pages under `q/` are the first links to the questions. They stay, because people have shared them.
 
 ## House rules for the words
 
