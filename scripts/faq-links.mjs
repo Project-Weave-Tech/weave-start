@@ -34,11 +34,11 @@ for (const { id, l, q, short, html } of all) {
   if (!short) throw new Error(`${id} (${l}): data-short is missing.`);
   mkdirSync(`${here}/q/${l}`, { recursive: true });
   await page.evaluate(([net, q, short]) => {
-    document.body.innerHTML = `<style>body{margin:0;width:1200px;height:630px;overflow:hidden;background:#07451E;color:#fff;font-family:Inter}svg{position:absolute;inset:0;width:1200px}div{position:absolute;left:84px;top:0;width:900px;height:630px;display:flex;flex-direction:column;justify-content:center}h1{all:unset;font-size:64px;font-weight:700;line-height:1.14;letter-spacing:-.035em;text-wrap:balance}p{margin:30px 0 0;font-size:37px;line-height:1.42;color:#DCE8D2;text-wrap:pretty}small{margin-top:36px;font-size:27px;font-weight:600;color:#A9C795}</style>${net}<div><h1></h1><p></p><small>Project Weave</small></div>`;
+    document.body.innerHTML = `<style>body{margin:0;width:1200px;height:630px;overflow:hidden;background:#07451E;color:#fff;font-family:Inter}svg{position:absolute;inset:0;width:1200px}div{position:absolute;left:84px;top:0;width:900px;height:630px;display:flex;flex-direction:column;justify-content:center}h1{all:unset;font-size:64px;font-weight:700;line-height:1.14;letter-spacing:-.035em;text-wrap:balance}p{margin:30px 0 0;font-size:37px;line-height:1.42;color:#DCE8D2;text-wrap:pretty}</style>${net}<div><h1></h1><p></p></div>`;
     document.querySelector('h1').textContent = q; document.querySelector('p').textContent = short;
   }, [net, q, short]);
   await page.evaluate(() => document.fonts.ready);
-  const high = await page.evaluate(() => [...document.querySelectorAll('h1,p,small')].reduce((s, e) => s + e.getBoundingClientRect().height, 66));
+  const high = await page.evaluate(() => [...document.querySelectorAll('h1,p')].reduce((s, e) => s + e.getBoundingClientRect().height, 30));
   if (high > 560) throw new Error(`${id} (${l}): the text is too long for the picture.`);
   const png = await page.screenshot({ path: `${here}/q/${l}/${id}.png` });
   const v = createHash('sha256').update(png).digest('hex').slice(0, 8), to = `../../faq.html#${l}/${id}`;
