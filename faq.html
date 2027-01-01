@@ -46,30 +46,30 @@ article p,article li{text-wrap:pretty}article p+p,article ul,article ul+p{margin
 <!-- One article per question. The id is its address and stays as it is once the link has been shared.
 data-short is the answer in one or two sentences, for the preview in a chat. After every change run: node scripts/links.mjs -->
 <article id="nostr">
-<div lang="en" data-short="Nostr is mainly made for public posts. Project Weave is about relationships: who knows each other, who belongs and who vouches for whom."><h2>What’s the difference from Nostr?</h2>
+<div lang="en" data-short="Nostr is mainly made for public posts. The protocols behind Project Weave are about relationships: who knows each other, who belongs and who vouches for whom."><h2>What’s the difference from Nostr?</h2>
 <p>Nostr is mainly made for publishing in the open without depending on a platform. You sign posts with your key, and servers called relays pass them on. Who you follow is usually public.</p>
-<p>Project Weave is about relationships: who knows each other, who belongs to a community and who vouches for whom. These statements are signed and belong to the people involved. You decide who sees them, and you can use a different identifier for each relationship.</p>
+<p>Project Weave isn’t a protocol itself. It brings open protocols to real communities. These protocols are about relationships: who knows each other, who belongs to a community and who vouches for whom. These statements are signed and belong to the people involved. You decide who sees them, and you can use a different identifier for each relationship.</p>
 <p>They have a lot in common: your identity belongs to you, not to a platform. Apps from different teams speak a common language, so they work together. And when you switch apps, you take your contacts with you.</p></div>
-<div lang="de" data-short="Nostr ist vor allem für öffentliche Beiträge gemacht. Bei Project Weave geht es um Beziehungen: wer sich kennt, wer dazugehört und wer für wen bürgt."><h2>Was ist der Unterschied zu Nostr?</h2>
-<p>Nostr ist vor allem dafür gemacht, öffentlich zu veröffentlichen, ohne von einer Plattform abzuhängen. Du unterschreibst Beiträge mit deinem Schlüssel, und Server, die Relays, verteilen sie. Wem du folgst, ist normalerweise öffentlich.</p>
-<p>Bei Project Weave geht es um Beziehungen: wer sich kennt, wer zu einer Gemeinschaft gehört und wer für wen bürgt. Solche Aussagen werden unterschrieben und gehören den Beteiligten. Du entscheidest, wem du sie zeigst, und kannst in jeder Beziehung eine andere Kennung verwenden.</p>
+<div lang="de" data-short="Nostr ist vor allem für öffentliche Beiträge gemacht. Bei den Protokollen hinter Project Weave geht es um Beziehungen: wer sich kennt, wer dazugehört und wer für wen bürgt."><h2>Was ist der Unterschied zu Nostr?</h2>
+<p>Nostr ist vor allem dafür gemacht, Beiträge zu veröffentlichen, ohne von einer Plattform abzuhängen. Du unterschreibst sie mit deinem Schlüssel, und Server, die Relays, verteilen sie. Wem du folgst, ist normalerweise öffentlich.</p>
+<p>Project Weave ist selbst kein Protokoll, sondern bringt offene Protokolle in echte Gemeinschaften. In diesen Protokollen geht es um Beziehungen: wer sich kennt, wer zu einer Gemeinschaft gehört und wer für wen bürgt. Solche Aussagen werden unterschrieben und gehören den Beteiligten. Du entscheidest, wem du sie zeigst, und kannst in jeder Beziehung eine andere Kennung verwenden.</p>
 <p>Vieles ist beiden gemeinsam: Deine Identität gehört dir und keiner Plattform. Apps verschiedener Teams sprechen eine gemeinsame Sprache und arbeiten deshalb zusammen. Und wenn du die App wechselst, nimmst du deine Kontakte mit.</p></div>
 </article>
 
 <article id="nostr-together">
-<div lang="en" data-short="They complement each other: Nostr for what everyone may see, Project Weave for relationships and memberships that you control."><h2>How can Nostr and Project Weave work together?</h2>
-<p>They complement each other: Nostr for what everyone may see, Project Weave for relationships and memberships that you control.</p>
+<div lang="en" data-short="They complement each other: Nostr for what everyone may see, the protocols behind Project Weave for relationships and memberships that you control."><h2>How can Nostr and Project Weave work together?</h2>
+<p>They complement each other: Nostr for what everyone may see, the protocols behind Project Weave for relationships and memberships that you control.</p>
 <p>We see three ways:</p>
 <ul><li><b>Identity:</b> A Nostr key can also be written as a DID, <a href="https://nostrcg.github.io/did-nostr/">did:nostr</a>. So a community could issue a membership to your Nostr identity. But if you use the same key everywhere, you can be recognized everywhere. For private relationships, a separate identifier is better.</li>
 <li><b>Trust:</b> A Nostr app could show you that the person behind an account is known to your friends, if that person wants this.</li>
-<li><b>Transport:</b> Nostr relays can also carry encrypted messages between Project Weave apps.</li></ul>
+<li><b>Transport:</b> Nostr relays can also carry encrypted messages between apps that use these protocols.</li></ul>
 <p>This isn’t ready yet. If you’d like to build it, <a href="mailto:hello@projectweave.tech">write to us</a>.</p></div>
-<div lang="de" data-short="Sie ergänzen sich: Nostr für das, was alle sehen dürfen, Project Weave für Beziehungen und Mitgliedschaften, über die du selbst bestimmst."><h2>Wie können Nostr und Project Weave zusammenwirken?</h2>
-<p>Sie ergänzen sich: Nostr für das, was alle sehen dürfen, Project Weave für Beziehungen und Mitgliedschaften, über die du selbst bestimmst.</p>
+<div lang="de" data-short="Sie ergänzen sich: Nostr für das, was alle sehen dürfen, die Protokolle hinter Project Weave für Beziehungen und Mitgliedschaften, über die du selbst bestimmst."><h2>Wie können Nostr und Project Weave zusammenwirken?</h2>
+<p>Sie ergänzen sich: Nostr für das, was alle sehen dürfen, die Protokolle hinter Project Weave für Beziehungen und Mitgliedschaften, über die du selbst bestimmst.</p>
 <p>Drei Wege sind denkbar:</p>
 <ul><li><b>Identität:</b> Ein Nostr-Schlüssel lässt sich auch als DID schreiben, als <a href="https://nostrcg.github.io/did-nostr/">did:nostr</a>. Eine Gemeinschaft könnte ihre Mitgliedschaft also für deine Nostr-Identität ausstellen. Wer überall denselben Schlüssel nutzt, ist aber auch überall wiederzuerkennen. Für private Beziehungen ist eine eigene Kennung besser.</li>
 <li><b>Vertrauen:</b> Eine Nostr-App könnte dir zeigen, dass hinter einem Konto jemand steht, den deine Freunde kennen, wenn diese Person das möchte.</li>
-<li><b>Transport:</b> Nostr-Relays können auch verschlüsselte Nachrichten zwischen Project-Weave-Apps weiterleiten.</li></ul>
+<li><b>Transport:</b> Nostr-Relays können auch verschlüsselte Nachrichten zwischen Apps weiterleiten, die diese Protokolle nutzen.</li></ul>
 <p>Fertig ist das noch nicht. Wenn du daran bauen möchtest, <a href="mailto:hello@projectweave.tech">schreib uns</a>.</p></div>
 </article>
 
