@@ -460,6 +460,8 @@ ax.innerHTML=`<div class="axto"><a class="axbk" href="./#${L}">← Project Weave
 +(one?`<div class="axp">${O.map(i=>`<button data-c="${i}">${i===3?t.gb:t.a[i][1]}</button>`).join('')}</div></div><div class="axm">${svg(cur,t.n,al(t,cur))}${stack(t)}</div><div class="axo2"><div class="axx" data-g="1">${lg}</div><div class="axx" data-g="0">${lt}</div></div>`
 :`</div><div class="axm axgs">${svg(3,t.n,t.n.al,'-12 40 344 276')}<div>${gtx(t)}${lg}</div></div><div class="axg">${t.a.slice(0,3).map((a,i)=>`<article class="axc">${svg(i,t.n,al(t,i),view(0,false))}${txt(a,t)}</article>`).join('')}</div><div class="axg axzw">${[5,4].map(i=>`<article class="axc">${svg(i,t.n,al(t,i))}${txt(t.a[i],t)}</article>`).join('')}</div>${lt}`)+`<p class="axgo"><a href="./#start">${t.go}</a></p>`;
 if(one)on(cur);
+// the start page opens in the language shown here, also when that came from the link
+ax.querySelector('.axgo a').onclick=()=>{try{localStorage.setItem('weave-lang',L)}catch(e){}};
 ax.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{L=b.dataset.l;try{localStorage.setItem('weave-lang',L)}catch(e){}history.replaceState(null,'','#'+L);draw()});ax.querySelector('#th').onclick=()=>{const e=document.documentElement,d=e.dataset.theme?e.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches,n=d?'light':'dark';e.dataset.theme=n;try{localStorage.setItem('rls-theme',n)}catch(x){}};ax.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{one=b.dataset.v==='0';draw()});ax.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>go(+b.dataset.c))}
 draw();onhashchange=()=>{if(D[location.hash.slice(1)]){L=location.hash.slice(1);draw()}};
 </script></body></html>
