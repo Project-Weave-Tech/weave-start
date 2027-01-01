@@ -195,7 +195,8 @@ const D=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y);E=[];P.forEach((a,i)=>P.forEach((b,j)
 P=P.filter(p=>E.some(e=>e.includes(p)));
 g.innerHTML=E.map(()=>'<line/>').join('')+P.map(p=>`<circle r="${p.r}"${p.f?' class="f"':''}/>`).join('');const c=g.children;E.forEach((e,i)=>e.l=c[i]);P.forEach((p,i)=>p.c=c[E.length+i]);move(0)};
 const move=t=>{for(const p of P){p.u=p.x+Math.sin(t*p.s+p.a)*3;p.w=p.y+Math.cos(t*p.s*.8+p.a)*3;p.c.setAttribute('cx',p.u);p.c.setAttribute('cy',p.w)}for(const e of E){const[a,b]=e;e.l.setAttribute('x1',a.u);e.l.setAttribute('y1',a.w);e.l.setAttribute('x2',b.u);e.l.setAttribute('y2',b.w)}};
-draw();document.fonts?.ready.then(graph);
+/* A link from another page to a section: kept before the language takes its place in the address. */
+const sec=location.hash;draw();if(/^#(build|how|start|join)$/.test(sec))document.querySelector(sec).scrollIntoView();document.fonts?.ready.then(graph);
 const ro=new ResizeObserver(()=>{const o=document.getElementById('g').getBoundingClientRect();if(o.width+'x'+o.height!==size)graph()});ro.observe(app);
 if(!still){let n=0;const loop=t=>{if(++n%2&&scrollY<700)move(t/1000);requestAnimationFrame(loop)};requestAnimationFrame(loop)}
 }</script></body></html>
