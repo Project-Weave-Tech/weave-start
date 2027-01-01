@@ -222,6 +222,8 @@ function frame(a,b,t,n,z=0,from=a){
     vg:'S1',V:'S1'
   };
 
+  // Among the first four pictures the lines stay upright: their upper ends do not swerve with the servers
+  if(a<4&&b<4)for(const k of ['mb','ma','mm'])delete owner[k];
   if(sv)owner.g1='S2';
   if(hj)owner.mm='M1';
 
